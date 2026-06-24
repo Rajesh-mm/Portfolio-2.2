@@ -17,7 +17,7 @@ export default function Footer() {
         </p>
         <div style={{ display: 'flex', gap: '20px' }}>
           {[
-            { l: 'LinkedIn', h: 'https://linkedin.com/in/rajeshmmysoremath' },
+            { l: 'LinkedIn', h: 'https://www.linkedin.com/in/rajeshmmysoremath/' },
             { l: 'Email',    h: 'mailto:rajeshmm5321@gmail.com' },
           ].map(({ l, h }) => (
             <Link key={l} href={h}
